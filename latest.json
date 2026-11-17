@@ -1,5 +1,5 @@
 {
-  "version": "1.2.1",
-  "notes": "New: audio mixer, lo-fi effect, ambience sounds and effects, videos without songs, background video sound, round spinning logo, faster export; fixes for AI model downloads (antivirus/timeouts) and sideways phone videos. When updating, do not tick \"Delete the application data\". / Baru: audio mixer, efek lo-fi, suara dan efek ambience, video tanpa lagu, suara video latar, logo bulat berputar, export lebih cepat; perbaikan unduhan model AI (antivirus/timeout) dan video HP miring. Saat update, jangan centang \"Delete the application data\".",
+  "version": "1.2.2",
+  "notes": "New: Spectrum tab with 5 new styles (incl. Trap spectrum) and a new Glow ring, AI 'Behind the subject', Slowed + Reverb / Sped up, Use as a song, + Effects with 8 new effects (heavy rain, rain ripples, lightning, fog, spotlights...), Spotify / YouTube Music / Apple Music / TikTok follow animations, new look; faster export with a color filter. When updating, do not tick \"Delete the application data\". / Baru: tab Spectrum dengan 5 gaya baru (termasuk Trap spectrum) dan Glow ring baru, AI 'Behind the subject', Slowed + Reverb / Sped up, Use as a song, + Effects dengan 8 efek baru (hujan deras, riak hujan, petir, kabut, lampu panggung...), animasi follow Spotify / YouTube Music / Apple Music / TikTok, tampilan baru; export dengan filter warna lebih cepat. Saat update, jangan centang \"Delete the application data\".",
   "url": "https://github.com/RatuMelodi/ratu-melody-visualizer-releases/releases/latest"
 }
