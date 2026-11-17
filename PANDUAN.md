@@ -1,6 +1,6 @@
 # Panduan Ratu Melody Visualizer PRO
 
-Aplikasi Windows untuk membuat video musik: latar video/gambar, visualizer yang bergerak mengikuti musik, lirik yang muncul tepat saat dinyanyikan, lalu export ke MP4 siap unggah. Bisa satu lagu, bisa juga playlist panjang.
+Aplikasi Windows untuk membuat video musik: latar video/gambar, spectrum (visualizer) yang bergerak mengikuti musik, lirik yang muncul tepat saat dinyanyikan, lalu export ke MP4 siap unggah. Bisa satu lagu, bisa juga playlist panjang.
 
 Tampilan aplikasinya berbahasa Inggris. Di panduan ini nama tombol dan menu ditulis **tebal** persis seperti di aplikasi.
 
@@ -82,17 +82,18 @@ Tab ada di sisi kiri. Urutan kerja yang disarankan dari atas ke bawah:
 1. **Project**: pilih ukuran dan bentuk video dan, kalau mau cepat, pilih salah satu **Built-in templates** sebagai titik awal.
 2. **Audio**: klik **+ Add songs…**. Pilih satu lagu, atau beberapa sekaligus untuk membuat playlist. Format: MP3, WAV, FLAC, M4A, AAC, OGG, OPUS, dan juga file video (MP4, MOV, MKV, WEBM) yang suaranya dipakai sebagai lagu. Urutan lagu bisa digeser. Membuat video tanpa lagu? Lihat bagian 5.
 3. **Background**: pilih gambar atau video latar. Video yang lebih pendek dari lagu diulang otomatis (ada pilihan ulang halus maju-mundur). Untuk playlist bisa memakai beberapa video/gambar bergantian.
-4. **Visualizer**: pilih gaya, warna, bentuk, posisi, dan seberapa kuat reaksinya terhadap dentuman.
-5. **Overlay**: tambahkan pemutar "Now Playing", judul lagu, bingkai kamera, partikel (bintang, salju, bokeh, dan lain-lain), efek ambience (api, lilin, uap kopi, hujan di kaca), teks, gambar, GIF, atau video efek.
+4. **Spectrum** (dulu bernama Visualizer): pilih gaya, warna, bentuk, posisi, dan seberapa kuat reaksinya terhadap dentuman. Di atas warna ada deretan tema warna siap pakai; tombol pipet di samping kotak warna mengambil warna langsung dari preview.
+5. **Overlay**: tambahkan pemutar "Now Playing", judul lagu, tracklist, animasi **Subscribe / Follow** (YouTube, Spotify, YouTube Music, Apple Music, TikTok), bingkai kamera, teks, gambar, GIF, video efek, atau efek lewat **+ Effects** (lihat bagian 5).
 6. **Lyrics**: tampilkan lirik (lihat bagian 6).
 7. **Export**: simpan menjadi MP4 (lihat bagian 8).
 
 Tips:
 
 - Tekan tombol putar di bawah untuk melihat hasilnya langsung. Semua perubahan terlihat seketika.
-- Benda di kanvas (visualizer, lirik, overlay) bisa diklik lalu digeser dan diubah ukurannya langsung.
+- Benda di kanvas (spectrum, lirik, overlay) bisa diklik lalu digeser dan diubah ukurannya langsung.
 - Simpan pekerjaan dengan **Save**. File project berakhiran `.mvp`. Jangan memindahkan atau mengganti nama file lagu/video yang dipakai project; kalau terlanjur, aplikasi akan meminta Anda menunjukkan lokasi barunya.
 - **↶ / ↷** di kanan atas untuk membatalkan dan mengulang perubahan.
+- Angka waktu di slider bisa diketik langsung, misalnya `0:40` atau `1:05:00`.
 
 ### Logo channel bulat yang berputar
 
@@ -103,22 +104,56 @@ Pilih overlay gambar (**Overlay** → **+ Image**), lalu buka bagian **Shape & s
 - **Border**: garis tepi bulat, tebal dan warnanya bisa diatur.
 - **Spin**: logo berputar terus. Nilai dalam putaran per menit; 6–10 terlihat tenang. Nilai minus = berlawanan arah jarum jam.
 
-Untuk tampilan seperti video musik populer: pilih visualizer bulat (**Radial bars**, **Pulse ring**, atau **Particle circle**), letakkan logo bulat tepat di tengahnya, lalu di **Beat reaction** pilih **Kick** supaya logo ikut berdenyut.
+Untuk tampilan seperti video musik populer: pilih spectrum bulat (**Trap spectrum**, **Glow ring**, **Radial bars**, **Pulse ring**, atau **Particle circle**), letakkan logo bulat tepat di tengahnya, lalu di **Beat reaction** logo pilih **Kick** supaya logo ikut berdenyut.
+
+### Trap spectrum
+
+Garis neon pelangi di sekeliling logo bulat. Bagian tengahnya dibiarkan kosong untuk logo.
+
+- **Pattern**: **Bunny ears (top)** (dua telinga miring ke atas), **Ears at the bottom**, **Planet ring (sides)** (tonjolan panjang ke kiri-kanan), **Four ears (cross)**, atau **All (ears + ring)**.
+- **Color layers**: jumlah garis pelangi (0–8). **Front** = warna garis paling luar (putih), **First color layer** = warna awal pelangi.
+- **Layer spacing**: jarak antargaris.
+- **Spin**: spectrum berputar terus. Nilai dalam putaran per menit; 3–10 terlihat tenang. Nilai minus = berlawanan arah jarum jam.
+- **Solid layers**: lapisan berisi penuh (gaya klasik), bukan garis.
+- **Sensitivity**: seberapa jauh telinga melonjak saat bass masuk.
+
+Lapisan luar turun lebih lambat dari lapisan dalam, jadi setelah dentuman bass garis-garis kembali satu per satu.
+
+### Spectrum dan efek di belakang objek (Behind the subject)
+
+Membuat cincin spectrum di belakang penyanyi, atau api di belakang speaker, seolah-olah menyatu dengan gambar latar. Hanya untuk latar **gambar**.
+
+1. **Background** → bagian **Behind the subject** → klik **✂ Cut out the subject (AI)**. Pertama kali, aplikasi mengunduh model AI sekitar 225 MB. Memotong butuh beberapa detik sampai satu menit.
+2. Di spectrum atau efek yang ingin ditaruh di belakang, centang **Behind the subject**.
+3. Ada bagian yang terlewat, misalnya judul atau logo? Klik **+ Add area**, lalu tarik kotak di sekeliling bagian itu pada preview. Ada yang seharusnya di belakang tetapi ikut di depan? Klik **− Remove area** dan tarik kotak di atasnya.
+
+Punya potongan objek sendiri (PNG transparan seukuran gambar latar)? Pakai **Use my PNG…**.
 
 ### Video klip berlagu sebagai latar
 
-Ingin memakai video klip yang sudah ada lagunya, lalu menambahkan lirik dan visualizer?
+Ingin memakai video klip yang sudah ada lagunya, lalu menambahkan lirik dan spectrum?
 
-1. **Background** → **Video**: pilih video itu. **Jangan** centang **Use the video's own sound**.
-2. **Audio** → **+ Add songs…**: tambahkan **video yang sama**. Dari sinilah lirik, visualizer, dan suara diambil.
+1. **Background** → **Video**: pilih video itu.
+2. Klik **♪ Use as a song (lyrics + spectrum)**. Video yang sama ditambahkan ke tab **Audio**, dan suara latarnya dimatikan supaya lagu tidak terdengar dobel.
 
-Lirik, visualizer, dan denyut ketukan hanya membaca lagu di tab **Audio**. Bila kedua tempat sama-sama mengeluarkan suara, lagunya terdengar dobel (aplikasi memberi peringatan).
+Lirik, spectrum, dan denyut ketukan hanya membaca lagu di tab **Audio**. Bila kedua tempat sama-sama mengeluarkan suara, lagunya terdengar dobel (aplikasi memberi peringatan).
 
 ---
 
 ## 5. Audio, suasana, dan konten tanpa lagu
 
 Semua pengaturan di bawah ada di tab **Audio** dan berlaku untuk preview maupun hasil export.
+
+### Slowed + Reverb / Sped up
+
+Di tab **Audio**, klik sebuah lagu, lalu buka **Slowed + Reverb / Sped up**.
+
+1. Pilih preset: **Slowed + Reverb**, **Very slowed**, **Sped up**, atau **Nightcore**. Atau atur sendiri **Speed**, **Reverb**, dan **Room size**.
+2. **Keep the pitch**: bila dicentang, nada tetap; bila tidak, lebih lambat juga lebih rendah seperti piringan hitam (gaya slowed yang umum).
+3. **Replace the original in the playlist**: centang untuk mengganti lagu aslinya; tanpa centang, versi baru ditambahkan di bawahnya.
+4. Klik **Make "…" version**.
+
+Aplikasi membuat file lagu baru di samping file aslinya. Lirik yang sudah disinkronkan ikut diregangkan, jadi tetap pas tanpa sync ulang.
 
 ### Audio mixer
 
@@ -144,9 +179,16 @@ Efek ini untuk musik. Pada suara hujan atau suara alam saja, bedanya hampir tida
 
 Suara latar yang diulang terus di bawah musik, juga di jeda antarlagu: **Rain**, **Thunder (distant)**, **Fire crackle**, **Wind**, **Ocean waves**, **Stream / brook**, **Wind chimes**, **Birds**, **Firecrackers**, **Vinyl crackle**. Pilih lewat **+ Choose…**, atur **Volume** masing-masing, dan boleh ditumpuk (misalnya hujan + petir). Semua suara dibuat oleh aplikasi sendiri, jadi aman dipakai di YouTube.
 
-### Efek ambience (gambar)
+### Efek gambar (+ Effects)
 
-Di **Overlay** → **+ Ambience**: **Fireplace fire**, **Candle flame**, **Coffee steam**, **Smoke**, **Rain on glass**, **Flickering light**. Geser kotaknya ke tempat yang pas di gambar latar (misalnya bagian bawah kotak di sumbu lilin atau di bibir cangkir). Kekuatan, kecepatan, kedipan, cahaya, warna, dan reaksi ketukan bisa diatur. Cocok dipadukan dengan suara ambience yang sesuai.
+Di **Overlay** → **+ Effects**, efek dikelompokkan:
+
+- **Rain & weather**: **Heavy rain** (hujan deras; **Wind (slant)** mengatur miringnya), **Light rain**, **Rain ripples & splashes** (riak dan cipratan di lantai atau jalan basah), **Rain on glass**, **Snow**, **Lightning**, **Ground fog**.
+- **Fire & smoke**: **Fireplace fire**, **Candle flame**, **Embers & sparks**, **Coffee steam**, **Smoke (incense, candle)**.
+- **Lights**: **Stage spotlights**, **Lens flare**, **Light leak**, **Flickering light**, **Bokeh**.
+- **Sky & magic**: **Twinkling stars**, **Meteor**, **Fireflies**, **Floating dust**, **Warp (from center)**.
+
+Geser kotaknya ke tempat yang pas di gambar latar (misalnya bagian bawah kotak di sumbu lilin, di bibir cangkir, atau kotak riak air di atas lantai). Kekuatan, kecepatan, kedipan, cahaya, warna, dan reaksi ketukan bisa diatur. Untuk badai: **Heavy rain** + **Rain ripples & splashes** + **Lightning**, ditambah suara Rain dan Thunder.
 
 ### Konten tanpa lagu (ASMR, suara alam, relaksasi)
 
@@ -208,6 +250,7 @@ Saat lagu ditambahkan di tab **Audio**, liriknya langsung terisi. Ini cara palin
 - Di timeline bawah, baris dan kata bisa **digeser** untuk mengatur waktunya dengan tangan.
 - Baris yang sudah benar bisa **dikunci** (ikon gembok) supaya tidak berubah saat sync ulang.
 - **✕** menghapus baris (misalnya ad-lib yang tidak perlu tampil).
+- Ada baris yang terlewat? Klik **+ Add line**, ketik barisnya, dan aplikasi mencarikan waktunya.
 - Seluruh lirik terasa sedikit terlalu cepat atau lambat? Geser **Timing offset**.
 
 ### Tampilan lirik
@@ -242,7 +285,7 @@ Selama teks lirik bisa didapat, pakai cara utama.
 
 Untuk yang mengelola channel playlist: membuat beberapa video sekaligus dari kumpulan lagu yang sama.
 
-1. Siapkan project playlist seperti biasa (lagu, latar, visualizer, lirik).
+1. Siapkan project playlist seperti biasa (lagu, latar, spectrum, lirik).
 2. Buka tab **Batch**, tentukan **Number of videos**.
 3. Video 1 memakai urutan lagu dari tab **Audio**; video lainnya diacak, begitu juga urutan video latarnya. Klik **Reshuffle song orders** untuk acakan lain.
 4. Isi **Title**, **Description**, dan **Tags** di bagian **YouTube text**. Tulis `{chapters}` di deskripsi untuk daftar lagu beserta waktunya.
@@ -272,7 +315,7 @@ Catatan:
 
 ## 9. Pembaruan aplikasi
 
-Bila ada versi baru, tombol **Update available** muncul di bagian atas aplikasi. Klik tombol itu, unduh installer barunya, lalu jalankan. Tidak perlu uninstall versi lama; project, lisensi, dan model AI tetap ada.
+Bila ada versi baru, tombol emas **Update to v…** dengan titik merah berkedip muncul di bagian atas aplikasi, dan jendela info terbuka sekali. Klik tombol itu, unduh installer barunya, lalu jalankan. Tidak perlu uninstall versi lama; project, lisensi, dan model AI tetap ada.
 
 Pembeli pre-release mendapat semua pembaruan fitur tanpa biaya tambahan selama lisensinya masih aktif.
 
