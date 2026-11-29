@@ -83,7 +83,7 @@ Tab ada di sisi kiri. Urutan kerja yang disarankan dari atas ke bawah:
 2. **Audio**: klik **+ Add songs…**. Pilih satu lagu, atau beberapa sekaligus untuk membuat playlist. Format: MP3, WAV, FLAC, M4A, AAC, OGG, OPUS, dan juga file video (MP4, MOV, MKV, WEBM) yang suaranya dipakai sebagai lagu. Urutan lagu bisa digeser. Membuat video tanpa lagu? Lihat bagian 5.
 3. **Background**: pilih gambar atau video latar. Video yang lebih pendek dari lagu diulang otomatis (ada pilihan ulang halus maju-mundur). Untuk playlist bisa memakai beberapa video/gambar bergantian.
 4. **Spectrum** (dulu bernama Visualizer): pilih gaya, warna, bentuk, posisi, dan seberapa kuat reaksinya terhadap dentuman. Di atas warna ada deretan tema warna siap pakai; tombol pipet di samping kotak warna mengambil warna langsung dari preview.
-5. **Overlay**: tambahkan pemutar "Now Playing", judul lagu, tracklist, animasi **Subscribe / Follow** (YouTube, Spotify, YouTube Music, Apple Music, TikTok), bingkai kamera, teks, gambar, GIF, video efek, atau efek lewat **+ Effects** (lihat bagian 5).
+5. **Overlay**: tambahkan pemutar "Now Playing", judul lagu, tracklist, animasi **Subscribe / Follow** (YouTube, Spotify, YouTube Music, Apple Music, TikTok), **Cinema bars**, bingkai kamera, teks, gambar, GIF, video efek, atau efek lewat **+ Effects** (lihat bagian 5). Tiap overlay bisa diberi **Mask** supaya hanya tampil di bagian tertentu.
 6. **Lyrics**: tampilkan lirik (lihat bagian 6).
 7. **Export**: simpan menjadi MP4 (lihat bagian 8).
 
@@ -105,6 +105,8 @@ Pilih overlay gambar (**Overlay** → **+ Image**), lalu buka bagian **Shape & s
 - **Spin**: logo berputar terus. Nilai dalam putaran per menit; 6–10 terlihat tenang. Nilai minus = berlawanan arah jarum jam.
 
 Untuk tampilan seperti video musik populer: pilih spectrum bulat (**Trap spectrum**, **Glow ring**, **Radial bars**, **Pulse ring**, atau **Particle circle**), letakkan logo bulat tepat di tengahnya, lalu di **Beat reaction** logo pilih **Kick** supaya logo ikut berdenyut.
+
+Spectrum bulat juga bisa berputar: di tab **Spectrum**, geser slider **Spin** (putaran per menit, minus = berlawanan arah jarum jam). Berlaku untuk Radial bars, Radial wave, Pulse ring, Particle circle, Glow ring, Spike circle, dan Trap spectrum.
 
 ### Trap spectrum
 
@@ -137,6 +139,49 @@ Ingin memakai video klip yang sudah ada lagunya, lalu menambahkan lirik dan spec
 2. Klik **♪ Use as a song (lyrics + spectrum)**. Video yang sama ditambahkan ke tab **Audio**, dan suara latarnya dimatikan supaya lagu tidak terdengar dobel.
 
 Lirik, spectrum, dan denyut ketukan hanya membaca lagu di tab **Audio**. Bila kedua tempat sama-sama mengeluarkan suara, lagunya terdengar dobel (aplikasi memberi peringatan).
+
+### Footage: klip yang sama berulang kali, dan trim
+
+Di **Background** → **Footage**, beberapa video/gambar diputar bergantian.
+
+- **Duplicate** (ikon salin di baris klip): klip yang sama dipakai lagi, tepat di bawahnya. Tiap salinan punya trim sendiri, jadi satu video bisa dipakai untuk beberapa adegan berbeda.
+- **✂ Trim** (atau klik baris videonya): buang beberapa detik di awal (**Cut from start**) dan di akhir (**Cut from end**). **▶ Play trimmed loop** memutar potongannya berulang, berguna untuk mencari titik ulang yang mulus. Baris yang di-trim menunjukkan bagian yang dipakai, misalnya "✂ 6.85–12.03 s".
+
+Catatan: project berisi footage yang disimpan di versi 1.3.0 tidak terbaca benar di versi lama (1.2.2 ke bawah).
+
+### Zoom dan posisi latar
+
+**Background** → bagian **Zoom & position**: perbesar gambar atau video latar melewati batas layar, lalu geser bagian mana yang terlihat.
+
+- Klik **✥ Move / zoom on preview**: tarik untuk menggeser (otomatis pas di tengah; tahan **Alt** untuk bebas), tarik sudut atau putar roda mouse untuk zoom. Garis putus-putus menunjukkan seluruh gambar.
+- Atau pakai slider **Zoom**, **Position X**, **Position Y**. **Reset** mengembalikan ke semula.
+
+Beat pulse, Behind the subject, dan potongan objek AI ikut menyesuaikan.
+
+### Mask: overlay hanya di bagian tertentu
+
+Membuat hujan hanya terlihat di kaca jendela, atau efek hanya di satu sudut. Pilih overlay, lalu di bagian **Mask** centang **Mask (show only inside a shape)**.
+
+1. Klik pada preview untuk menaruh titik-titik di sekeliling area (misalnya bingkai jendela). Atau mulai dari bentuk **▭** (kotak) / **◯** (lingkaran).
+2. Tarik titik atau garis untuk merapikan bentuk; tarik bagian dalam bentuk untuk memindahkan semuanya. Klik kanan titik untuk menghapusnya.
+3. Klik **Done** (atau **✓ Done editing**). **✎ Edit points on preview** untuk mengubah lagi.
+
+Pengaturan:
+
+- **Invert**: tampil di luar bentuk, bukan di dalam.
+- **Feather**: tepi bentuk dibuat lembut (memudar selebar nilai itu). 0 = tepi tajam.
+- **Expand**: memperbesar (+) atau mengecilkan (−) bentuk tanpa memindahkan titiknya.
+- **Strength**: seberapa kuat bagian luar disembunyikan. 100% = hilang total.
+
+Bentuk mask menempel di layar, bukan di kotak overlay, jadi tetap di tempatnya walau overlay digeser atau diperbesar.
+
+### Cinema bars (bar hitam film)
+
+**Overlay** → **+ Cinema bars**: bar di atas dan bawah layar seperti film bioskop.
+
+- **Show the bars**: **Opening only** (di pembuka, lalu bergeser hilang; atur **Shown for**) atau **Whole video** (sepanjang video, bisa dengan **Slide out at the end of the video**).
+- **Bar size**: 2.39 : 1 (cinema widescreen), 2.00 : 1, 1.85 : 1 (slim bars), atau **Custom bar height**.
+- Warna dan **Slide time** (lama bar bergeser masuk) bisa diatur. Dengan **Beat reaction**, bar ikut berdenyut.
 
 ---
 
@@ -189,6 +234,8 @@ Di **Overlay** → **+ Effects**, efek dikelompokkan:
 - **Sky & magic**: **Twinkling stars**, **Meteor**, **Fireflies**, **Floating dust**, **Warp (from center)**.
 
 Geser kotaknya ke tempat yang pas di gambar latar (misalnya bagian bawah kotak di sumbu lilin, di bibir cangkir, atau kotak riak air di atas lantai). Kekuatan, kecepatan, kedipan, cahaya, warna, dan reaksi ketukan bisa diatur. Untuk badai: **Heavy rain** + **Rain ripples & splashes** + **Lightning**, ditambah suara Rain dan Thunder.
+
+**Rain on glass**: ukuran tetes air tetap sama walau kotaknya diperbesar, jadi satu kotak bisa menutup seluruh jendela. Atur **Drop size** (8–300%) dan **Spacing** (jarak antartetes). Supaya hujan hanya terlihat di kaca, pakai **Mask** (bagian 4).
 
 ### Konten tanpa lagu (ASMR, suara alam, relaksasi)
 
@@ -253,9 +300,49 @@ Saat lagu ditambahkan di tab **Audio**, liriknya langsung terisi. Ini cara palin
 - Ada baris yang terlewat? Klik **+ Add line**, ketik barisnya, dan aplikasi mencarikan waktunya.
 - Seluruh lirik terasa sedikit terlalu cepat atau lambat? Geser **Timing offset**.
 
+### Lirik bahasa Arab
+
+Lirik berhuruf Arab bisa disinkronkan seperti biasa, baik dengan harakat maupun tanpa harakat (gundul). Tampilannya otomatis dari kanan ke kiri: sorotan Karaoke, Word box, Kinetic, dan Typewriter berjalan dari kanan.
+
+Ingin cara baca Latin di bawah tulisan Arab, seperti video karaoke Arab? Tulis cara bacanya **tepat di bawah** tiap baris Arab:
+
+```
+يا نور الهلال
+Ya nural hilal
+أقبل تعال فالشوق طال
+Aqbil ta'al fasyauqu thal
+```
+
+- Baris Latin itu tidak ikut disinkronkan sendiri. Ia tampil lebih kecil di bawah baris Arab, dan sorotannya ikut berjalan bersama kata Arab yang sedang dinyanyikan.
+- Ada baris Latin yang memang dinyanyikan tersendiri (misalnya bait bahasa Inggris)? Beri satu baris kosong di antaranya.
+- Cara baca bisa disembunyikan dengan mematikan **Show Latin reading** di bagian **Style**.
+- Untuk tulisan Arab, pilih font dari kelompok **Arabic** (misalnya Amiri, Cairo, Tajawal, Reem Kufi, Aref Ruqaa).
+- Lirik dengan harakat biasanya lebih tepat sinkronnya. Fitur tulis-lirik-otomatis menghasilkan huruf Arab tanpa harakat dan tanpa cara baca Latin.
+
 ### Tampilan lirik
 
 Di bagian **Style** ada enam gaya: Standard, Karaoke, Stacked, Word box, Kinetic, Typewriter. Atur juga font, warna, ukuran, garis tepi, bayangan, dan posisi. Gaya berlaku untuk semua lagu di project.
+
+### Font
+
+Daftar **Font** (di lirik dan di overlay teks, judul lagu, tracklist) dikelompokkan:
+
+- **Windows**: font yang sudah ada di komputer (Segoe UI, Arial, Georgia, Impact, dll.).
+- **Display**: 18 font bawaan untuk judul dan lirik (Montserrat, Poppins, Oswald, Bebas Neue, Anton, Playfair Display, Pacifico, Dancing Script, Great Vibes, Orbitron, Press Start 2P, dll.).
+- **Arabic**: 10 font Arab bawaan (Amiri, Cairo, Tajawal, Noto Kufi Arabic, Reem Kufi, El Messiri, Aref Ruqaa, Lalezar, Rakkas, Marhey).
+- **My fonts**: font Anda sendiri. Pilih **+ Add font file…** di paling bawah daftar, lalu pilih file `.ttf` atau `.otf`.
+
+Font bawaan berlisensi bebas (SIL Open Font License), aman untuk video yang dimonetisasi. Font sendiri (misalnya unduhan dari situs font gratis) dimuat dari lokasi filenya, jadi **jangan pindahkan filenya** setelah ditambahkan. Periksa sendiri lisensinya: banyak font gratis hanya untuk pemakaian pribadi ("personal use"), bukan untuk channel yang menghasilkan uang.
+
+### Menyimpan timestamp lirik (.srt, .lrc, .txt)
+
+Setelah lirik disinkronkan, di bagian **2 · Sync to the vocals** ada **Save timestamps**:
+
+- **.srt**: subtitle untuk YouTube atau aplikasi edit video.
+- **.lrc**: lirik sinkron untuk pemutar musik.
+- **.txt**: daftar sederhana "mulai - selesai baris".
+
+Bila ada 2 lagu atau lebih yang sudah sinkron, centang **All songs, times of the whole video** untuk satu file berisi semua lagu dengan waktu sesuai video jadinya.
 
 ### Cadangan: tidak punya teks lirik
 
@@ -308,6 +395,7 @@ Catatan:
 - Sambungkan charger laptop; mode hemat baterai memperlambat export.
 - Ukuran lebih tinggi butuh waktu lebih lama dan file lebih besar. Untuk YouTube, 1080p sudah cukup.
 - Versi trial: maksimal 720p dan ada watermark.
+- Sebelum mulai, aplikasi memeriksa drive tujuan. Bila ruang kosongnya kurang, atau drive berformat FAT32 (sering pada flashdisk) sementara videonya lebih dari 4 GB, muncul peringatan. Simpan ke drive lain atau kosongkan ruang dulu.
 - **Simpan hasil export ke SSD.** Menyimpan ke harddisk biasa (HDD), flashdisk, atau folder OneDrive yang sedang menyinkronkan bisa membuat export jauh lebih lambat.
 - Setelah export selesai, aplikasi menampilkan kecepatan rata-rata dan kartu grafis yang dipakai. Tombol **Copy speed details** menyalin rinciannya; kirimkan ke kami bila export terasa lambat.
 
@@ -343,3 +431,6 @@ Supaya cepat dibantu, sertakan: versi aplikasi, apa yang Anda lakukan, dan tangk
 | Unduhan model AI gagal ("timeout" atau "certificate") | Aplikasi sudah mencoba ulang sendiri. Bila tetap gagal, unduh file lewat tautan yang ditampilkan di browser, lalu pakai **Import from a folder…**. |
 | Lagu terdengar dobel | Video yang sama dipakai di **Background** dengan **Use the video's own sound** dan di tab **Audio**. Matikan salah satunya. |
 | Aplikasi terkunci setelah trial | Masukkan kunci lisensi. Project Anda tetap aman. |
+| Export berhenti di tengah jalan | Baca pesannya: drive penuh, file terlalu besar untuk FAT32, akses ditolak, atau (tanpa keterangan) kemungkinan diblokir antivirus. Simpan ke drive lain atau tambahkan pengecualian di antivirus. |
+| Font sendiri tertulis "(file missing)" | File font dipindah atau dihapus. Kembalikan ke tempat semula, atau hapus dari daftar lalu tambahkan lagi dari lokasi barunya. |
+| Huruf Arab di lirik terputus atau berbentuk kotak | Pilih font dari kelompok **Arabic**. Sebagian font Latin tidak punya huruf Arab. |
