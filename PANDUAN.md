@@ -19,7 +19,7 @@ Tampilan aplikasinya berbahasa Inggris. Di panduan ini nama tombol dan menu ditu
 
 Catatan jujur:
 
-- Aplikasi ini diuji pada laptop Intel Core i7-1165G7, RAM 16 GB, grafis Intel Iris Xe, Windows 11. Di sana video playlist 13 menit ukuran 720p selesai di-export dalam ±6 menit.
+- Aplikasi ini diuji pada laptop Intel Core i7-1165G7, RAM 16 GB, grafis Intel Iris Xe, Windows 11. Di sana video 4 menit ukuran 1080p selesai di-export dalam ±1,5 menit, dan jauh lebih cepat bila **Turbo export** bisa dipakai (lihat bagian 8).
 - Spek "minimum" di atas adalah perkiraan, belum diuji satu per satu. **Coba dulu versi trial 3 hari di komputer Anda sebelum membeli.**
 - Belum tersedia untuk Mac, Linux, atau HP.
 - Setelah model AI terpasang, aplikasi bisa dipakai tanpa internet. Lisensi juga tidak perlu internet.
@@ -81,9 +81,9 @@ Tab ada di sisi kiri. Urutan kerja yang disarankan dari atas ke bawah:
 
 1. **Project**: pilih ukuran dan bentuk video dan, kalau mau cepat, pilih salah satu **Built-in templates** sebagai titik awal.
 2. **Audio**: klik **+ Add songs…**. Pilih satu lagu, atau beberapa sekaligus untuk membuat playlist. Format: MP3, WAV, FLAC, M4A, AAC, OGG, OPUS, dan juga file video (MP4, MOV, MKV, WEBM) yang suaranya dipakai sebagai lagu. Urutan lagu bisa digeser. Membuat video tanpa lagu? Lihat bagian 5.
-3. **Background**: pilih gambar atau video latar. Video yang lebih pendek dari lagu diulang otomatis (ada pilihan ulang halus maju-mundur). Untuk playlist bisa memakai beberapa video/gambar bergantian.
+3. **Background**: pilih gambar atau video latar. Video yang lebih pendek dari lagu diulang otomatis (ada pilihan ulang halus maju-mundur). Untuk playlist bisa memakai beberapa video/gambar bergantian (**Mixed footage**). Di bagian paling bawah tab ini ada **Intro** dan **Outro**.
 4. **Spectrum** (dulu bernama Visualizer): pilih gaya, warna, bentuk, posisi, dan seberapa kuat reaksinya terhadap dentuman. Di atas warna ada deretan tema warna siap pakai; tombol pipet di samping kotak warna mengambil warna langsung dari preview.
-5. **Overlay**: tambahkan pemutar "Now Playing", judul lagu, tracklist, animasi **Subscribe / Follow** (YouTube, Spotify, YouTube Music, Apple Music, TikTok), **Cinema bars**, bingkai kamera, teks, gambar, GIF, video efek, atau efek lewat **+ Effects** (lihat bagian 5). Tiap overlay bisa diberi **Mask** supaya hanya tampil di bagian tertentu.
+5. **Overlay**: tambahkan pemutar "Now Playing", judul lagu, tracklist, animasi **Subscribe / Follow** (YouTube, Spotify, YouTube Music, Apple Music, TikTok), **Cinema bars**, bingkai kamera, teks, **Running text** (teks berjalan), gambar, GIF, video efek, atau efek lewat **+ Effects** (lihat bagian 5). Tiap overlay bisa diberi **Mask** supaya hanya tampil di bagian tertentu.
 6. **Lyrics**: tampilkan lirik (lihat bagian 6).
 7. **Export**: simpan menjadi MP4 (lihat bagian 8).
 
@@ -107,6 +107,12 @@ Pilih overlay gambar (**Overlay** → **+ Image**), lalu buka bagian **Shape & s
 Untuk tampilan seperti video musik populer: pilih spectrum bulat (**Trap spectrum**, **Glow ring**, **Radial bars**, **Pulse ring**, atau **Particle circle**), letakkan logo bulat tepat di tengahnya, lalu di **Beat reaction** logo pilih **Kick** supaya logo ikut berdenyut.
 
 Spectrum bulat juga bisa berputar: di tab **Spectrum**, geser slider **Spin** (putaran per menit, minus = berlawanan arah jarum jam). Berlaku untuk Radial bars, Radial wave, Pulse ring, Particle circle, Glow ring, Spike circle, dan Trap spectrum.
+
+### Spectrum tiga warna
+
+Di tab **Spectrum**, bagian **Colors**, centang **Three colors**. Pilih salah satu dari 9 palet (Studio LED, Sunset, Ocean, Aurora, Fire, Synthwave, Gold, Forest, Rose) atau tentukan ketiga warnanya sendiri.
+
+Tidak tersedia untuk Speaker, VU meter, Glow ring, dan Trap spectrum, karena warna di gaya itu punya peran masing-masing.
 
 ### Trap spectrum
 
@@ -140,14 +146,46 @@ Ingin memakai video klip yang sudah ada lagunya, lalu menambahkan lirik dan spec
 
 Lirik, spectrum, dan denyut ketukan hanya membaca lagu di tab **Audio**. Bila kedua tempat sama-sama mengeluarkan suara, lagunya terdengar dobel (aplikasi memberi peringatan).
 
-### Footage: klip yang sama berulang kali, dan trim
+### Mixed footage: menyusun beberapa klip di timeline
 
-Di **Background** → **Footage**, beberapa video/gambar diputar bergantian.
+Di **Background** → **Mixed footage** (dulu bernama Footage), beberapa video/gambar diputar bergantian.
 
-- **Duplicate** (ikon salin di baris klip): klip yang sama dipakai lagi, tepat di bawahnya. Tiap salinan punya trim sendiri, jadi satu video bisa dipakai untuk beberapa adegan berbeda.
-- **✂ Trim** (atau klik baris videonya): buang beberapa detik di awal (**Cut from start**) dan di akhir (**Cut from end**). **▶ Play trimmed loop** memutar potongannya berulang, berguna untuk mencari titik ulang yang mulus. Baris yang di-trim menunjukkan bagian yang dipakai, misalnya "✂ 6.85–12.03 s".
+Susunannya bisa diatur di timeline di bawah preview. Timeline bisa diedit bila klip diputar **In order** dengan **Each video's own length**; pada pilihan lain, klik **✂ Edit clips on a timeline** lebih dulu.
 
-Catatan: project berisi footage yang disimpan di versi 1.3.0 tidak terbaca benar di versi lama (1.2.2 ke bawah).
+- **Memotong awal/akhir klip**: tarik tepi kiri atau kanan klip.
+- **Mengubah urutan**: tarik klip ke tempat lain.
+- **✂ Split** (tombol **S**): membelah klip di posisi garis putar. Untuk membuang bagian tengah sebuah video: belah di awal dan di akhir bagian itu, lalu hapus potongan tengahnya.
+- **Duplicate**: klip yang sama dipakai sekali lagi. Tiap salinan punya potongan sendiri.
+- **Delete**: menghapus klip dari susunan. File aslinya tidak terhapus.
+- **No crossfade**: klip ini langsung muncul, tanpa memudar dari klip sebelumnya.
+- **Fit song** menampilkan seluruh video, **Fit clips** hanya klip-klipnya. Zoom dengan tombol **−** / **+** atau **Ctrl** + roda mouse.
+
+Gelombang lagu tampil di timeline yang sama, jadi pergantian klip mudah dipaskan dengan musik. Bila semua klip lebih pendek dari lagu, susunannya diulang; bagian ulangan tampil redup dengan tulisan "Repeats until the song ends".
+
+### Memotong satu video latar
+
+Latar biasa (**Background** → **Video**) juga punya timeline di bawah preview. Tarik ujung kiri atau kanan video untuk memakai bagian tertentu saja; bagian itulah yang diulang. Potongan ini berlaku juga untuk mode **Ping-pong** dan suara asli videonya. **Reset trim** mengembalikan video utuh.
+
+### Intro dan outro
+
+Klip pembuka dan penutup yang tampil **satu kali saja**: intro sebelum lagu pertama, outro setelah lagu terakhir. Contohnya animasi logo channel atau ajakan subscribe.
+
+1. Buka **Background**, gulir ke paling bawah.
+2. Klik **+ Add an intro (video / image)…** atau **+ Add an outro (video / image)…**.
+3. Atur bagian yang dipakai dengan **Clip start** dan **Clip end**. Untuk gambar, atur lamanya dengan **Shown for**.
+4. Klik **▶ Preview the intro** atau **▶ Preview the outro** untuk melihatnya.
+
+Pengaturan lain:
+
+- **Crossfade**: lama peralihan ke atau dari video lagu. 0 = langsung berganti.
+- **Fit**: **Fit whole** menampilkan klip utuh, **Fill screen** memenuhi layar dengan memotong tepinya.
+- **Use the intro's own sound** / **Use the outro's own sound**: memakai suara klipnya, dengan **Volume** sendiri.
+
+Yang perlu diketahui:
+
+- Selama intro dan outro, spectrum, overlay, dan lirik disembunyikan. Lagu dan latar baru mulai setelah intro selesai.
+- Keduanya ditambahkan ke setiap video pada **One song**, **All songs, separate files**, dan **Batch**.
+- File `.srt` otomatis digeser sepanjang intro supaya tetap pas dengan videonya.
 
 ### Zoom dan posisi latar
 
@@ -175,6 +213,16 @@ Pengaturan:
 
 Bentuk mask menempel di layar, bukan di kotak overlay, jadi tetap di tempatnya walau overlay digeser atau diperbesar.
 
+### Running text (teks berjalan ala berita)
+
+**Overlay** → **+ Running text**: pita dengan teks yang terus berjalan, seperti di siaran berita. Cocok untuk info rilis, ajakan follow, atau ucapan.
+
+- **News items (one per line)**: satu baris = satu berita. `{title}` dan `{artist}` otomatis berganti sesuai lagu yang sedang diputar.
+- Gaya siap pakai: **Breaking news**, **Classic TV**, **Sport**, **Minimal**, **Gold**, **Light**.
+- **Label**: tulisan tetap di ujung pita, misalnya NOW PLAYING, berbentuk **Box**, **Arrow**, atau **Slant**. Kosongkan bila tidak perlu.
+- **Separator** (pemisah antarberita), **Speed**, arah jalan, font, warna, dan **Accent line** bisa diatur.
+- Ukuran teks mengikuti tinggi pita: tarik sudutnya di preview.
+
 ### Cinema bars (bar hitam film)
 
 **Overlay** → **+ Cinema bars**: bar di atas dan bawah layar seperti film bioskop.
@@ -188,6 +236,18 @@ Bentuk mask menempel di layar, bukan di kotak overlay, jadi tetap di tempatnya w
 ## 5. Audio, suasana, dan konten tanpa lagu
 
 Semua pengaturan di bawah ada di tab **Audio** dan berlaku untuk preview maupun hasil export.
+
+### Memakai sebagian lagu (untuk Shorts, Reels, TikTok)
+
+Di tab **Audio**, klik lagunya, lalu lihat bagian **Use part of the song**.
+
+1. Pilih panjangnya: **15**, **30**, **45**, **60**, atau **90 s**. Aplikasi langsung memilih bagian paling keras, yang sering kali reff.
+2. Kalau kurang pas, geser bagian yang terang di gelombang, tarik tepinya, atau ketik **Start** dan **End**. **▶ Play this part** memutarnya, **Find loudest part** mencari lagi bagian paling keras.
+3. Klik **Full** untuk kembali memakai seluruh lagu.
+
+Panjang video, lirik, dan spectrum ikut menyesuaikan. Analisis lirik juga hanya mengerjakan bagian itu, jadi jauh lebih cepat.
+
+Teks lirik yang ditempel dianggap milik **seluruh lagu**. Bila Anda hanya menempel lirik bagian yang dipakai, nyalakan **The text above is only for the chosen part of the song** di tab **Lyrics**.
 
 ### Slowed + Reverb / Sped up
 
@@ -230,12 +290,29 @@ Di **Overlay** → **+ Effects**, efek dikelompokkan:
 
 - **Rain & weather**: **Heavy rain** (hujan deras; **Wind (slant)** mengatur miringnya), **Light rain**, **Rain ripples & splashes** (riak dan cipratan di lantai atau jalan basah), **Rain on glass**, **Snow**, **Lightning**, **Ground fog**.
 - **Fire & smoke**: **Fireplace fire**, **Candle flame**, **Embers & sparks**, **Coffee steam**, **Smoke (incense, candle)**.
+- **Christmas lights**: lampu hias kelap-kelip dalam 5 susunan (lihat di bawah).
 - **Lights**: **Stage spotlights**, **Lens flare**, **Light leak**, **Flickering light**, **Bokeh**.
 - **Sky & magic**: **Twinkling stars**, **Meteor**, **Fireflies**, **Floating dust**, **Warp (from center)**.
 
 Geser kotaknya ke tempat yang pas di gambar latar (misalnya bagian bawah kotak di sumbu lilin, di bibir cangkir, atau kotak riak air di atas lantai). Kekuatan, kecepatan, kedipan, cahaya, warna, dan reaksi ketukan bisa diatur. Untuk badai: **Heavy rain** + **Rain ripples & splashes** + **Lightning**, ditambah suara Rain dan Thunder.
 
 **Rain on glass**: ukuran tetes air tetap sama walau kotaknya diperbesar, jadi satu kotak bisa menutup seluruh jendela. Atur **Drop size** (8–300%) dan **Spacing** (jarak antartetes). Supaya hujan hanya terlihat di kaca, pakai **Mask** (bagian 4).
+
+### Lampu Natal (Christmas lights)
+
+**Overlay** → **+ Effects** → kelompok **Christmas lights**. Pilih susunannya:
+
+- **Tree garland**: untaian lampu melilit pohon.
+- **Tree, scattered**: lampu tersebar di seluruh pohon.
+- **String lights**: lampu gantung melengkung, misalnya di atap atau dinding.
+- **Curtain**: untaian menjuntai, misalnya di depan jendela.
+- **Everywhere**: lampu merata di seluruh kotak.
+
+Untuk pohon di gambar latar, tarik kotaknya sampai sisi atas menyentuh **pucuk pohon** dan kedua sudut bawah berada di **dahan terbawah**. Untuk bentuk lain, pakai **Mask** (bagian 4).
+
+- **Blinking**: **Twinkle** (kelap-kelip acak), **Colors in turn** (warna bergantian), **Running** (berjalan), **Slow fade** (terang-redup pelan), atau **Always on**. Kecepatannya diatur lewat **Speed**.
+- **Colors**: Classic, Warm white, Cool white, Red & green, Gold & white, Icy blue, atau warna sendiri.
+- **Lights** (jumlah lampu), **Bulb size**, **Glow**, dan **Show the wire** (kabelnya terlihat).
 
 ### Konten tanpa lagu (ASMR, suara alam, relaksasi)
 
@@ -321,6 +398,8 @@ Aqbil ta'al fasyauqu thal
 
 ### Tampilan lirik
 
+Tidak ingin lirik tampil di video? Matikan **Show lyrics in the video** di bagian atas tab **Lyrics**. Teks dan hasil sinkronnya tetap tersimpan.
+
 Di bagian **Style** ada enam gaya: Standard, Karaoke, Stacked, Word box, Kinetic, Typewriter. Atur juga font, warna, ukuran, garis tepi, bayangan, dan posisi. Gaya berlaku untuk semua lagu di project.
 
 ### Font
@@ -341,6 +420,8 @@ Setelah lirik disinkronkan, di bagian **2 · Sync to the vocals** ada **Save tim
 - **.srt**: subtitle untuk YouTube atau aplikasi edit video.
 - **.lrc**: lirik sinkron untuk pemutar musik.
 - **.txt**: daftar sederhana "mulai - selesai baris".
+
+Bila project memakai intro, waktu di file `.srt` sudah termasuk intronya. File `.lrc` untuk satu lagu tetap mengikuti lagunya.
 
 Bila ada 2 lagu atau lebih yang sudah sinkron, centang **All songs, times of the whole video** untuk satu file berisi semua lagu dengan waktu sesuai video jadinya.
 
@@ -380,6 +461,11 @@ Untuk yang mengelola channel playlist: membuat beberapa video sekaligus dari kum
 
 Perlu minimal 2 lagu. Makin banyak lagu, makin berbeda urutan antar video.
 
+- **Turbo export** juga bisa dinyalakan di sini, di bagian **Speed** (penjelasannya di bagian 8). Pada **Mixed footage** dengan **In order**, tiap video mendapat urutan klip yang berbeda dan Turbo tetap bekerja.
+- Intro dan outro ditambahkan ke setiap video. Waktu chapter sudah memperhitungkan intronya.
+- **Shut down the computer when finished** mematikan komputer setelah semua video selesai.
+- Setelah selesai, **Copy speed details** menyalin laporan kecepatan tiap video. Tombol ini juga muncul bila proses gagal atau dibatalkan, lengkap dengan sebab berhentinya.
+
 ---
 
 ## 8. Export
@@ -399,11 +485,46 @@ Catatan:
 - **Simpan hasil export ke SSD.** Menyimpan ke harddisk biasa (HDD), flashdisk, atau folder OneDrive yang sedang menyinkronkan bisa membuat export jauh lebih lambat.
 - Setelah export selesai, aplikasi menampilkan kecepatan rata-rata dan kartu grafis yang dipakai. Tombol **Copy speed details** menyalin rinciannya; kirimkan ke kami bila export terasa lambat.
 
+### Turbo export
+
+Banyak video musik berisi gambar yang berulang: latar yang diputar terus, logo, tracklist. Dengan **Turbo export**, bagian berulang digambar **satu kali** lalu disalin, sehingga export bisa selesai berkali-kali lebih cepat.
+
+1. Di tab **Export** (atau **Batch**), nyalakan **Turbo export**. Aplikasi menampilkan perkiraan berapa banyak yang harus digambar.
+2. Bila Turbo belum bisa dipakai, aplikasi menyebutkan penyebabnya. Klik **Make Turbo-ready** untuk menyesuaikan project. Yang diubah tertulis di bawah tombol, dan bisa dibatalkan dengan **Ctrl+Z**.
+3. Bila muncul tombol **Make Turbo faster**, masih ada bagian yang bisa dibuat berulang.
+
+Contoh nyata di laptop Intel Iris Xe, ukuran 1080p:
+
+| Video | Lama export dengan Turbo |
+| --- | --- |
+| Satu lagu, 4 menit 37 detik | 8 detik |
+| Satu lagu dengan Running text, 4 menit 37 detik | 16 detik |
+| Mixed footage, 4 menit 3 detik | 14 detik (tanpa Turbo 1 menit 18 detik) |
+| Playlist, 59 menit | 2–4 menit |
+| Batch 3 video, masing-masing 13 menit | 7 setengah menit untuk ketiganya |
+
+**Loop motion** (tab **Spectrum**): agar bisa disalin, spectrum dan denyut ketukan mengulang potongan pendek dari lagu pertama. Gerakannya tetap hidup, tetapi **tidak lagi mengikuti lagu yang sedang diputar**. Bila gerakan harus pas dengan musik, biarkan **Loop motion** mati dan export tanpa Turbo.
+
+Yang perlu diketahui:
+
+- Bagian yang selalu berubah tetap digambar seperti biasa, misalnya saat lirik tampil. Video yang penuh lirik hanya sedikit lebih cepat.
+- **Make Turbo-ready** mematikan bar kemajuan dan penunjuk waktu di pemutar "Now Playing", karena keduanya berubah terus. Pemutarnya sendiri tetap tampil.
+- Dengan Loop motion, GIF, video overlay, dan Running text bisa berjalan sampai 8% lebih cepat atau lambat supaya pas dengan ulangannya. Efek partikel dan suasana bisa tampak sedikit lebih lembut daripada di preview.
+- **Mixed footage** perlu **In order**. Dengan **Shuffle**, klip tidak berulang sehingga hampir tidak ada yang bisa disalin. Videonya juga harus lebih panjang dari **dua kali** satu putaran semua klip. Contoh: 6 klip dengan total 2 menit baru terbantu Turbo pada video di atas 4 menit. Untuk lagu pendek, pakai klip lebih sedikit atau lebih pendek.
+
+### Mematikan komputer setelah export
+
+Nyalakan **Shut down the computer when finished** di tab **Export** atau **Batch**, misalnya untuk export semalaman. Setelah selesai, muncul hitung mundur 60 detik dengan tombol **Cancel shutdown**.
+
+**Simpan dulu pekerjaan di program lain.** Semua program yang terbuka ikut ditutup, dan pekerjaan yang belum disimpan di sana akan hilang. Komputer tidak dimatikan bila export gagal atau dibatalkan.
+
 ---
 
 ## 9. Pembaruan aplikasi
 
 Bila ada versi baru, tombol emas **Update to v…** dengan titik merah berkedip muncul di bagian atas aplikasi, dan jendela info terbuka sekali. Klik tombol itu, unduh installer barunya, lalu jalankan. Tidak perlu uninstall versi lama; project, lisensi, dan model AI tetap ada.
+
+Project dari versi lama bisa dibuka di versi baru. Sebaliknya, jangan membuka project dari versi baru di versi lama: fitur yang belum dikenal bisa hilang atau tampil keliru.
 
 Pembeli pre-release mendapat semua pembaruan fitur tanpa biaya tambahan selama lisensinya masih aktif.
 
@@ -426,7 +547,11 @@ Supaya cepat dibantu, sertakan: versi aplikasi, apa yang Anda lakukan, dan tangk
 | Lirik meleset di beberapa baris | Pastikan teks sama dengan yang dinyanyikan (reff ditulis berulang). Perbaiki barisnya dengan klik dua kali, atau geser di timeline. |
 | Lirik meleset semua dengan selisih yang sama | Geser **Timing offset**. |
 | "Missing media files" saat membuka project | File lagu/video dipindah atau diganti nama. Tunjukkan lokasi barunya. |
-| Export lambat | Simpan ke SSD, tutup aplikasi lain, sambungkan charger, coba ukuran 1080p atau 720p. |
+| Export lambat | Simpan ke SSD, tutup aplikasi lain, sambungkan charger, coba ukuran 1080p atau 720p. Untuk playlist, nyalakan **Turbo export**. |
+| **Turbo export** tidak bisa dinyalakan | Ada bagian yang selalu berubah; namanya tertulis di bawah tombol. Klik **Make Turbo-ready**. |
+| Turbo menyala, tetapi export tidak lebih cepat | Lirik tampil hampir sepanjang video, **Mixed footage** memakai **Shuffle**, atau klipnya terlalu panjang dibanding lagunya (lihat bagian 8). Pakai **In order** dengan klip lebih sedikit, atau matikan **Show lyrics in the video** bila lirik tidak diperlukan. |
+| Spectrum tidak mengikuti musik | **Loop motion** menyala. Matikan di tab **Spectrum**. |
+| Lirik tidak tampil sama sekali | Periksa **Show lyrics in the video** di bagian atas tab **Lyrics**. |
 | Pesan "running without graphics acceleration" atau **Microsoft Basic Display Adapter** | Driver grafis belum terpasang, jadi export sangat lambat. Klik kanan Start → **Device Manager** → **Display adapters**. Pasang driver lewat **Settings** → **Windows Update** → **Advanced options** → **Optional updates** → **Driver updates**, atau unduh dari situs pembuat laptop/PC. Restart, lalu buka aplikasi lagi. |
 | Unduhan model AI gagal ("timeout" atau "certificate") | Aplikasi sudah mencoba ulang sendiri. Bila tetap gagal, unduh file lewat tautan yang ditampilkan di browser, lalu pakai **Import from a folder…**. |
 | Lagu terdengar dobel | Video yang sama dipakai di **Background** dengan **Use the video's own sound** dan di tab **Audio**. Matikan salah satunya. |
